@@ -1,0 +1,38 @@
+# autoclip
+
+> AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing
+
+## Documentation
+
+- [README](README.md): project overview and primary usage documentation.
+- [AGENTS.md](AGENTS.md): repository-specific instructions for coding agents.
+- [CLAUDE.md](CLAUDE.md): additional project instructions.
+- [CONTRIBUTING.md](CONTRIBUTING.md): contribution workflow.
+- [SECURITY.md](SECURITY.md): security reporting guidance.
+- [CHANGELOG.md](CHANGELOG.md): version history.
+- [BUILD_GUIDE.md](BUILD_GUIDE.md): build instructions.
+- [DOCKER.md](DOCKER.md): Docker setup.
+- [LICENSE](LICENSE): license terms.
+- [docs/](docs/): detailed technical documentation and references.
+
+## Technology
+
+- Python.
+
+## Project structure
+
+- `artifacts/`.
+- `backend/`: backend services.
+- `benchmarks/`.
+- `design/`.
+- `docs/`.
+- `frontend/`: frontend application.
+- `prompt/`.
+- `scripts/`: developer and build scripts.
+- `skills/`.
+- `src-tauri/`.
+
+## Repository
+
+- [GitHub repository](https://github.com/empresanjanini/autoclip)
+- Default branch: `main`.
