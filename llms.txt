@@ -2,37 +2,33 @@
 
 > AutoClip｜一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。Open-source AI video clipping & content repurposing
 
-## Documentation
+## Start here
 
-- [README](README.md): project overview and primary usage documentation.
-- [AGENTS.md](AGENTS.md): repository-specific instructions for coding agents.
-- [CLAUDE.md](CLAUDE.md): additional project instructions.
-- [CONTRIBUTING.md](CONTRIBUTING.md): contribution workflow.
-- [SECURITY.md](SECURITY.md): security reporting guidance.
-- [CHANGELOG.md](CHANGELOG.md): version history.
-- [BUILD_GUIDE.md](BUILD_GUIDE.md): build instructions.
-- [DOCKER.md](DOCKER.md): Docker setup.
-- [LICENSE](LICENSE): license terms.
-- [docs/](docs/): detailed technical documentation and references.
+- [README](./README.md): Project overview and primary usage documentation.
 
-## Technology
+## Project documentation
 
-- Python.
+- [User Installation Guide.En](./docs/USER_INSTALLATION_GUIDE.en.md): Installation and setup instructions.
+- [User Installation Guide](./docs/USER_INSTALLATION_GUIDE.md): Installation and setup instructions.
+- [88Api Setup.En](./docs/88API_SETUP.en.md)
+- [88Api Setup](./docs/88API_SETUP.md)
+- [Backend Architecture](./docs/BACKEND_ARCHITECTURE.md): Architecture and design reference.
+- [Infistar Setup.En](./docs/INFISTAR_SETUP.en.md)
+- [Infistar Setup](./docs/INFISTAR_SETUP.md)
+- [Speech Recognition Setup](./docs/SPEECH_RECOGNITION_SETUP.md)
 
-## Project structure
+## AI context
 
-- `artifacts/`.
-- `backend/`: backend services.
-- `benchmarks/`.
-- `design/`.
-- `docs/`.
-- `frontend/`: frontend application.
-- `prompt/`.
-- `scripts/`: developer and build scripts.
-- `skills/`.
-- `src-tauri/`.
+- [Agents](./AGENTS.md): Instructions and context for AI coding agents.
+- [Claude](./CLAUDE.md): Instructions and context for AI coding agents.
+- [Autoclip skill](./skills/autoclip/SKILL.md): AI agent skill for Autoclip.
+- [Product Board skill](./skills/product-board/SKILL.md): AI agent skill for Product Board.
 
-## Repository
+## Optional
 
-- [GitHub repository](https://github.com/empresanjanini/autoclip)
-- Default branch: `main`.
+- [Changelog](./CHANGELOG.md): Release and change history.
+- [Contributing](./CONTRIBUTING.md): How to contribute to the project.
+- [Readme En](./README-EN.md): Additional-language README.
+- [Readme Es](./README-ES.md): Additional-language README.
+- [Readme Fr](./README-FR.md): Additional-language README.
+- [Readme Ja](./README-JA.md): Additional-language README.
